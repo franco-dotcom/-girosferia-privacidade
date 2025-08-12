@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Política de Privacidade - GirosferIA</title>
+  <meta name="description" content="Política de Privacidade da GirosferIA para WhatsApp e Instagram (APIs Meta).">
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#1b1b1b;background:#fff;line-height:1.65}
+    main{max-width:920px;margin:40px auto;padding:0 20px}
+    h1,h2{line-height:1.25}
+    h1{margin:0 0 8px}
+    h2{margin:28px 0 12px}
+    ul{padding-left:22px}
+    footer{margin:40px 0 20px;color:#666;font-size:.9rem;text-align:center}
+    .muted{color:#555}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade – GirosferIA</h1>
+    <p class="muted"><strong>Última atualização:</strong> 12 de agosto de 2025</p>
+
+    <p>Esta Política descreve como coletamos, utilizamos, armazenamos e protegemos as informações fornecidas pelos usuários ao interagir com nosso agente de inteligência artificial integrado às <strong>APIs oficiais do WhatsApp e Instagram</strong> da Meta.</p>
+
+    <h2>1. Dados que Coletamos</h2>
+    <ul>
+      <li>Nome informado pelo usuário;</li>
+      <li>Número de telefone (WhatsApp);</li>
+      <li>Nome de usuário e perfil público (Instagram);</li>
+      <li>Mensagens de texto, áudios, imagens, PDFs e planilhas;</li>
+      <li>Dados de agendamento (data, hora, serviço);</li>
+      <li>Informações técnicas (data e hora da interação).</li>
+    </ul>
+
+    <h2>2. Finalidade do Uso dos Dados</h2>
+    <ul>
+      <li>Atendimento e respostas automáticas;</li>
+      <li>Agendamentos, confirmações e lembretes;</li>
+      <li>Personalização do atendimento e melhoria contínua;</li>
+      <li>Integrações necessárias (ex.: CRM).</li>
+    </ul>
+
+    <h2>3. Base Legal (LGPD)</h2>
+    <p>Consentimento e/ou legítimo interesse, conforme a <strong>Lei nº 13.709/2018</strong>.</p>
+
+    <h2>4. Armazenamento e Segurança</h2>
+    <ul>
+      <li>Armazenamento em <strong>Supabase</strong> e/ou servidores seguros, com criptografia e controle de acesso;</li>
+      <li>Proteção contra acesso ou divulgação não autorizados;</li>
+      <li>Retenção pelo tempo necessário à finalidade.</li>
+    </ul>
+
+    <h2>5. Compartilhamento de Dados</h2>
+    <p>Não vendemos ou alugamos dados pessoais. Compartilhamos somente com serviços essenciais ao funcionamento:</p>
+    <ul>
+      <li><strong>n8n</strong> (automação de fluxos);</li>
+      <li><strong>OpenAI</strong> (processamento de linguagem);</li>
+      <li><strong>Supabase</strong> (armazenamento e autenticação).</li>
+    </ul>
+
+    <h2>6. Direitos do Usuário</h2>
+    <ul>
+      <li>Acesso e correção de dados;</li>
+      <li>Revogação de consentimento;</li>
+      <li>Exclusão de dados pessoais.</li>
+    </ul>
+
+    <h2 id="exclusao-de-dados">7. Exclusão de Dados</h2>
+    <p>Para solicitar exclusão, envie e-mail para <strong>phelipe3009@hotmail.com</strong>. Responderemos em até <strong>7 dias úteis</strong>.</p>
+
+    <h2>8. Alterações nesta Política</h2>
+    <p>Podemos atualizar esta Política periodicamente. Alterações relevantes serão comunicadas pelos canais habituais.</p>
+
+    <footer>© 2025 – GirosferIA. Todos os direitos reservados.</footer>
+  </main>
+</body>
+</html>
